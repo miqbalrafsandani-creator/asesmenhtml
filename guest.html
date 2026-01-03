@@ -1,0 +1,142 @@
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width" initial-scale="0.1">
+		<title>Asesmen</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<style>
+			.navbar {
+				display: flex;
+				background-color: #213448;
+				color: white;
+				justify-content: space-between;
+				align-items: center;
+				font-family: 'Poppins', sans-serif;
+			}
+			
+			.nav-links {
+				display: flex;
+				gap: 24px;
+				list-style: none;
+				margin: 20px;
+			}
+			
+			.nav-links li a {
+				color: white;
+				text-decoration: none;
+				font-family: 'Montserrat', sans-serif;
+				transition: 0.3s ease;
+				display: inline-block;
+			}
+			
+			.nav-links li a:hover {
+				transform: scale(1.07);
+				font-weight: bold;
+			}
+			
+			.logo {
+				margin-left: 20px;
+				font-weight: bold;
+				font-size: 24px;
+				font-family: 'Poppins', sans-serif;
+			}
+			
+			.hero-title {
+				color: #547792;
+				text-align: center;
+				font-family: 'Montserrat', sans-serif;
+				font-size: 45px;
+				margin-top: 70px;
+			}
+			
+			.card-container {
+				display: flex;
+				justify-content: center;
+				margin-top: 50px;	
+				text-align: center;
+				gap: 15px;
+			}
+			
+			.card {
+				border: 2px solid #213448;
+				padding: 25px;
+				width: 300px;
+				border-radius: 25px;
+				box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+				text-align: center;
+			}
+			
+			.card-img {
+				width: 150px;
+				border-radius: 50%;
+				justify-content: center;
+				align-items: center;
+			}
+			
+			.card-title {
+				font-family: 'Poppins';
+				margin-top: 20px;
+			}
+			
+			.card-subtitle {
+				font-family: 'Poppins';
+			}
+			
+			.card-btn {
+				margin-top: 30px;
+				padding: 7.5 20px;
+				border-radius: 50px;
+				background-color: #007bff;
+				color: white;
+				font-family: 'Poppins';
+				transition: 0.3s ease;
+				border: none;
+			}
+			
+			.card-btn:hover {
+				transform: translateY(-3px);
+				cursor: pointer;
+			}
+			
+		</style>
+	</head>
+	
+	<body>
+		<nav class="navbar">
+			<div class="logo">GUEST</div>
+			<ul class="nav-links">
+				<li><a href="C:\Users\LOQ\PPLG X-2\belajar-coding\Ujian\asesmenhtml\asesmen.html">Home</a></li>
+				<li><a href="#">Contact</a></li>
+				<li><a href="#">Profile</a></li>
+			</ul>
+		</nav>
+		
+		<h1 class="hero-title">Daftar Pengunjung</h1>
+		<section class="card-container">
+			<div class="card">
+				<img src="C:\Users\LOQ\Pictures\foto_nis.jpg" alt="Foto Akun" class="card-img">
+				<h3 class="card-title">M. Iqbal Rafsandani</h3>
+				<p class="card-subtitle">Professional Account | Software Engineering | System Analyst</p>
+				<center><button class="card-btn">Lihat Profile</button></center>
+			</div>
+		
+			<div class="card">
+				<img src="C:\Users\LOQ\Pictures\foto_nis.jpg" alt="Foto Akun" class="card-img">
+				<h3 class="card-title">Satria Ivander Basithu</h3>
+				<p class="card-subtitle">Professional Account | Web Developer | Data Scientist</p>
+				<center><button class="card-btn">Lihat Profile</button></center>
+			</div>
+		
+			<div class="card">
+				<img src="C:\Users\LOQ\Pictures\foto_nis.jpg" alt="Foto Akun" class="card-img">
+				<h3 class="card-title">M. Naufal Arrasyid</h3>
+				<p class="card-subtitle">Professional Account | Cyber Security | AI Engineer</p>
+				<center><button class="card-btn">Lihat Profile</button></center>
+			</div>
+		</section>
+		
+		
+	</body>
+</html>
